@@ -30,7 +30,7 @@ class ReservasiService:
         )
 
         return {
-            "status": "TERKONFIRMASI",
+            "status": "GAGAL_TOTAL",
             "id_event": id_event.strip(),
             "jumlah_dipesan": jumlah,
             "sisa_kuota": sisa_terbaru,
